@@ -2,6 +2,8 @@ Welcome to the gpuocean wiki! Here we collect information that is useful to many
 
 ## Running on GPU-nodes in new PPI
 
+### Recipe
+
 1. Connect to MET using VPN
 
 2. Before you can reach the actual compute/GPU-nodes, you need to login to one of the login nodes:
@@ -10,8 +12,8 @@ or
 > ssh -AX <MET username>@ppi-r8login-b1.int.met.no
 
 3. After that I do (here for GPU node 1 in room A with 10G mem allocated):
-> qlogin -q gpu-r8.q -l h=gpu-01.ppi.met.no,h_rss=10G,mem_free=10G
-> source /modules/rhel8/conda/install/etc/profile.d/conda.sh
+> qlogin -q gpu-r8.q -l h=gpu-01.ppi.met.no,h_rss=10G,mem_free=10G 
+> source /modules/rhel8/conda/install/etc/profile.d/conda.sh 
 > conda activate gpuocean
 > module use /modules/MET/rhel8/user-modules
 > module load cuda
@@ -29,7 +31,7 @@ Note that some of the commands above can be collected in `.bashrc`
 
 Remember to exit the notebook server and logout of the compute/GPU-node (to kill the interactive job and free the resources) when finished.
 
-References:
+### References
 
 Information about "new" PPI (running RHEL 8) and the queue system (Sun Grid Engine) can be found in this section: https://dokit.met.no/brukerdok/post-processing_infrastructure?s[]=ppi#new_ppi_implementation_rhel8
 
