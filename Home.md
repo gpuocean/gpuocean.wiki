@@ -21,7 +21,7 @@ or
 > module load cuda  
 > cd \<root dir for notebooks or scripts\>  
 
-You have to make sure your code is included in the PYTHONPATH, which can be done like this (if the code is in the relative path '../src'):
+You have to make sure the python modules you want to import is included in the PYTHONPATH, which can be done like this (if the code is in the relative path '../src'):
 
 > conda install -c conda-forge conda-build  
 > conda-develop ../src
