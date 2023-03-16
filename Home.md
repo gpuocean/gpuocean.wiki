@@ -28,7 +28,7 @@ You have to make sure your code is included in the PYTHONPATH, which can be done
 
 > jupyter notebook --no-browser --ip=$(hostname -f)  
 
-(Then connect to the URL given by jupyter. If you are in room A you need to add ".[int.met.no](http://int.met.no/)" after the hostname.)
+\(Then connect to the URL given by jupyter. If you are in room A you need to add ".[int.met.no](http://int.met.no/)" after the hostname.\)
 
 or for batch/script execution
 
