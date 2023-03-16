@@ -7,11 +7,11 @@ Welcome to the gpuocean wiki! Here we collect information that is useful to many
 1. Connect to MET using VPN
 
 2. Before you can reach the actual compute/GPU-nodes, you need to login to one of the login nodes:
-> ssh -AX \<MET username>@ppi-r8login-a1.int.met.no  
+> ssh -AX \<MET username\>@ppi-r8login-a1.int.met.no  
 
 or  
 
-> ssh -AX \<MET username>@ppi-r8login-b1.int.met.no
+> ssh -AX \<MET username\>@ppi-r8login-b1.int.met.no
 
 3. After that I do (here for GPU node 1 in room A with 10G mem allocated):
 > qlogin -q gpu-r8.q -l h=gpu-01.ppi.met.no,h_rss=10G,mem_free=10G  
@@ -19,7 +19,7 @@ or
 > conda activate gpuocean  
 > module use /modules/MET/rhel8/user-modules  
 > module load cuda  
-> cd \<root dir for notebooks or scripts>  
+> cd \<root dir for notebooks or scripts\>  
 
 You have to make sure your code is included in the PYTHONPATH, which can be done like this (if the code is in the relative path '../src'):
 
