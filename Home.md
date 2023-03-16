@@ -7,8 +7,8 @@ Welcome to the gpuocean wiki! Here we collect information that is useful to many
 1. Connect to MET using VPN
 
 2. Before you can reach the actual compute/GPU-nodes, you need to login to one of the login nodes:
-> ssh -AX <MET username>@ppi-r8login-a1.int.met.no
-or
+> ssh -AX <MET username>@ppi-r8login-a1.int.met.no 
+or 
 > ssh -AX <MET username>@ppi-r8login-b1.int.met.no
 
 3. After that I do (here for GPU node 1 in room A with 10G mem allocated):
