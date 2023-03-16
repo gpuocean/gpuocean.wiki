@@ -11,7 +11,7 @@ Welcome to the gpuocean wiki! Here we collect information that is useful to many
 
 or  
 
-> ssh -AX <MET username>@ppi-r8login-b1.int.met.no
+> ssh -AX \<MET username>@ppi-r8login-b1.int.met.no
 
 3. After that I do (here for GPU node 1 in room A with 10G mem allocated):
 > qlogin -q gpu-r8.q -l h=gpu-01.ppi.met.no,h_rss=10G,mem_free=10G  
