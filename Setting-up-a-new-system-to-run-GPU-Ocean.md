@@ -32,7 +32,7 @@ bash Miniforge3-$(uname)-$(uname -m).sh
 ```
 mamba env create -f conda_environment.yml
 ```
-- Follow the remaining steps of the general instructions
+- Follow the remaining steps of the general instructions...
 - Recommended: Reach the machine via SSH
 ```
 sudo apt install openssh-server
