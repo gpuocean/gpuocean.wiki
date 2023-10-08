@@ -37,4 +37,4 @@ mamba env create -f conda_environment.yml
 ```
 sudo apt install openssh-server
 ```
-- If the GPU architecture is newer than the GeForce RTX30-series, then the pycuda wrapper needs an adaption. Go to the file `../miniforge3/envs/gpuocean/lib/python3.7/site-packages/pycuda/compiler.py` into the class `SourceModule` and set the variable for the GPU architecture in the initialiser to `arch="sm_80"`. 
+- If the GPU is newer than the GeForce RTX30-series, then the pycuda wrapper needs an adaption: Go to the file `../miniforge3/envs/gpuocean/lib/python3.7/site-packages/pycuda/compiler.py` into the class `SourceModule` and set the variable for the GPU architecture in the initialiser to `arch="sm_80"`. 
