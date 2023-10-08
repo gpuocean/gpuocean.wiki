@@ -33,8 +33,8 @@ bash Miniforge3-$(uname)-$(uname -m).sh
 mamba env create -f conda_environment.yml
 ```
 - Follow the remaining steps of the general instructions...
-- Recommended: Reach the machine via SSH
+- If the GPU is newer than the GeForce RTX30-series, then the pycuda wrapper needs an adaption: Go to the file `../miniforge3/envs/gpuocean/lib/python3.7/site-packages/pycuda/compiler.py` into the class `SourceModule` and set the variable for the GPU architecture in the initialiser to `arch="sm_80"`. 
+- Recommended: To reach the machine via SSH, do not forget to install openssh-server
 ```
 sudo apt install openssh-server
 ```
-- If the GPU is newer than the GeForce RTX30-series, then the pycuda wrapper needs an adaption: Go to the file `../miniforge3/envs/gpuocean/lib/python3.7/site-packages/pycuda/compiler.py` into the class `SourceModule` and set the variable for the GPU architecture in the initialiser to `arch="sm_80"`. 
