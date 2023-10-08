@@ -10,7 +10,7 @@ sudo update-alternatives --install /usr/bin/cc cc /usr/bin/gcc 30
 sudo apt install ubuntu-desktop
 sudo apt install nvidia-driver-535 nvidia-dkms-535
 ```
-- Install cuda 11.1
+- Install cuda 11.1 (with a small detour since the keys have changed)
 ```
 wget https://developer.download.nvidia.com/compute/cuda/11.1.0/local_installers/cuda-repo-ubuntu2004-11-1-local_11.1.0-455.23.05-1_amd64.deb
 sudo dpkg -i cuda-repo-ubuntu2004-11-1-local_11.1.0-455.23.05-1_amd64.deb
