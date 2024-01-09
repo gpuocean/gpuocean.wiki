@@ -1,6 +1,6 @@
 This is the suggested workflow, using private forks, short-lived branches, and pull requests.
 
-## Setup: 
+## Setup
 1. Start by forking the main repository to your own github user (button to the top right on github.com). This creates a copy of the whole repository, and will be your personal repository that you push to. Important: never push to the metno/gpuocean repository.
 
 2. Clone your own repository to your computer using the following git command
@@ -14,7 +14,7 @@ This is the suggested workflow, using private forks, short-lived branches, and p
     git remote set-url --push upstream no-pushing-allowed
     ```
 
-## Workflow: 
+## Workflow 
 1. Make sure you are on main
 
     ```git checkout main```
