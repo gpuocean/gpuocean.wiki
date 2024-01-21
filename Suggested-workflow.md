@@ -5,12 +5,12 @@ This is the suggested workflow, using private forks, short-lived branches, and p
 
 2. Clone your own repository to your computer using the following git command
 
-    ```git clone git@github.com:<YOUR-GITHUB-USER>/gpuocean.git```
+    ```git clone git@github.com:<YOUR-GITHUB-USER>/gpuocean/gpuocean.git```
 
 3. Add the upstream (READ ONLY!) to your remotes using
 
     ```
-    git remote add upstream git@github.com:metno/gpuocean.git
+    git remote add upstream git@github.com:gpuocean/gpuocean.git
     git remote set-url --push upstream no-pushing-allowed
     ```
 
