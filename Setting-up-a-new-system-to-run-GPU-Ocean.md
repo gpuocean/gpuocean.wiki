@@ -1,9 +1,9 @@
 These instructions apply specifically for very new GPUs where we encounter some backward compatibility issues...
 
 - Install Ubuntu 20.04 LTS (the necessary cuda version does not allow for a later LTS)
-- Install gcc-8 (the necessary cuda version does not allow for a later gcc)
+- Install gcc-8 and g++-8 (the necessary cuda version does not allow for a later gcc)
 ```
-sudo apt install gcc-8
+sudo apt install gcc-8 g++-8
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 30
 sudo update-alternatives --install /usr/bin/cc cc /usr/bin/gcc 30
 ```
